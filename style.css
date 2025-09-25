@@ -1,0 +1,161 @@
+body{
+        font-family: monospace;
+        overflow-x: hidden;
+}
+.Container{
+    background-color: darkblue;
+    color: white;
+    height: 70px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-family: monospace;
+}
+p{
+    display: inline-block;
+    text-align: center;
+}
+.p1{
+    margin-left: 50px;
+}
+.p2{
+    margin-left: 300px;
+}
+.p3{
+    margin-left: 400px;
+}
+.p4{
+    margin-left: 300px;
+}
+
+.hide{
+    display: none;
+}
+.close {
+    color: aliceblue;
+    background-color: red;
+    border: none;
+    width: 100px;
+    height: 50px;
+    font-size: 15px;
+    font-family: monospace;
+    border-radius: 4px;
+    align-items: center;
+}
+
+.close:hover,
+.close:active {
+    background-color: rgb(207, 0, 0);
+}
+
+.open {
+    color: aliceblue;
+    background-color: blue;
+    border: none;
+    width: 100px;
+    height: 50px;
+    font-size: 15px;
+    font-family: monospace;
+    border-radius: 4px;
+    align-items: center;
+}
+
+.open:hover,
+.open:active {
+    background-color: rgb(0, 0, 222);
+}
+
+@media screen and (max-width: 295px) {
+  .Container {
+    height: 50px;
+    font-size: 15px;
+    .p1{
+    margin-left: 30px;
+}
+.p2{
+    margin-left: 10px;
+}
+.p3{
+    margin-left: 10px;
+}
+.p4{
+    margin-left: 10px;
+}
+  }
+}
+
+@media screen and (max-width: 461px) {
+  .Container {
+    height: 50px;
+    font-size: 15px;
+    .p1{
+    margin-left: 50px;
+}
+.p2{
+    margin-left: 40px;
+}
+.p3{
+    margin-left: 50px;
+}
+.p4{
+    margin-left: 60px;
+}
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .Container {
+    height: 50px;
+    font-size: 15px;
+    .p1{
+    margin-left: 20px;
+}
+.p2{
+    margin-left: 40px;
+}
+.p3{
+    margin-left: 50px;
+}
+.p4{
+    margin-left: 60px;
+}
+  }
+}
+
+@media screen and (max-width: 390px) {
+  .Container {
+    height: 50px;
+    font-size: 15px;
+    .p1{
+    margin-left: 20px;
+}
+.p2{
+    margin-left: 40px;
+}
+.p3{
+    margin-left: 50px;
+}
+.p4{
+    margin-left: 60px;
+}
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .Container {
+    height: 50px;
+    font-size: 15px;
+    .p1{
+    margin-left: 20px;
+}
+.p2{
+    margin-left: 40px;
+}
+.p3{
+    margin-left: 50px;
+}
+.p4{
+    margin-left: 40px;
+}
+  }
+}
+
